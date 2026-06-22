@@ -1,0 +1,15 @@
+Probé la ruta POST enviando un JSON a http://localhost:3000/reportes.
+El servidor respondió con el reporte registrado y un id asignado automáticamente.
+
+Luego probé la ruta GET en http://localhost:3000/reportes.
+El servidor devolvió una lista con todos los reportes registrados:
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
+
+Los reportes se guardan en memoria mientras el servidor está encendido.
+Si se reinicia el servidor, la lista vuelve a quedar vacía.
